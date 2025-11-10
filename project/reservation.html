@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="reservation.css">
+    <title>Reservation</title>
+</head>
+<body>
+<div class="page">
+    <header>
+        <img src="banner_new1.png" class="banner-img" alt="#">
+        <nav class="nav-bar">
+            <ul class="nav-bar-page-links">
+                <li><a href="index.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservation.html">Reserve</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="reservation-info-text">
+        <h3>Please note</h3>
+        <p>We will do our best to accomodate your reservtion, however a reservation
+            is not guranteed until a confirmation email is recieved.</p>
+        <p>All parties of 8+ people are highly encouraged to contact us via 
+            email for reservations.</p>
+    </div>
+
+
+
+
+
+
+
+  <div class="form-box">
+  <section class="card">
+    <!-- LEFT: form -->
+    <form>
+      <h2>Reserve a Table</h2>
+
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" placeholder="Your name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+      <label for="party">Party size</label>
+      <select id="party" name="party" required>
+        <option value="" selected>Select…</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8+</option>
+      </select>
+
+      <label for="date">Date</label>
+      <input id="date" name="date" type="date" required>
+
+      <label for="time">Time</label>
+      <input id="time" name="time" type="time" required>
+
+      <label for="notes">Special requests (optional)</label>
+      <textarea id="notes" name="notes" placeholder="Allergies, high chair…"></textarea>
+
+      <button class="btn" type="submit">Reserve</button>
+    </form>
+
+    <!-- RIGHT: simple image -->
+    <aside class="info-box">
+      <img src="dining_hall.jpg" alt="Dining hall" class="dining-image">
+    </aside>
+  </section>
+</div>
+
+
+
+
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+            <h3>Weekly Specials</h3>
+            <p>Monday: Briyani</p>
+            <p>Wednesday: Nihari</p>
+            <p>Friday: Butter Chicken</p>
+            </div>
+
+            <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p>📞 (212) 555-1234</p>
+            <p>✉️ info@taibahcuisine.com</p>
+            </div>
+
+            <div class="footer-column">
+            <h3>Location & Hours</h3>
+            <p>123 Main St, Brooklyn, NY</p>
+            <p>Open 12 PM - 10 PM</p>
+            </div>
+        </div>
+    </footer>
+
+</div>  
+</body>
+</html>

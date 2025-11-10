@@ -1,0 +1,200 @@
+/* Root color scheme */
+:root {
+  --primary-color: #0B3D2E;     /* Deep Green */
+  --accent-color: #E6A400;      /* Saffron/Gold */
+  --bg-color: #FAF3E0;          /* Warm Cream */
+  --text-color: #333333;        /* Charcoal Gray */
+  --highlight-color: #B23A48;   /* Brick Red */
+}
+
+.page {
+  border: 0.5px solid #7c9d7a;   /* soft green outline */
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 1000px;
+  background-color: #FAF3E0;   /* your cream background */
+  border-radius: 8px;
+}
+
+/* Header styles */
+.banner-img{
+    width: 100%;
+    height: 200px;
+    margin: 0;
+    padding:0;
+}
+/* Nav bar container */
+.nav-bar{
+  background-color: #9bb39a;  /* your green */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+/* The UL that holds the items */
+.nav-bar-page-links{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* spread items across bar */
+  height: 50px;                   /* same as bar height */
+  margin: 0;
+  padding: 0 12px;                /* left/right breathing room */
+}
+/* Each item grows equally */
+.nav-bar-page-links li{
+  flex: 1;                        /* equal width columns */
+  text-align: center;             /* center the text in each column */
+}
+/* Only target the anchors inside the nav */
+.nav-bar-page-links a{
+  display: block;                 /* allows vertical padding to work */
+  padding: 14px 0;
+  font-size: 1.2em;
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+/* Optional: hover/active to match wireframe feel */
+.nav-bar-page-links a:hover{
+  background: rgba(0,0,0,0.08);
+}
+.nav-bar-page-links a.active{
+  background: #E6A400;           /* saffron accent */
+  color: #0B3D2E;
+}
+
+/* main section styles */
+/* text b4 main form */
+.reservation-info-text{
+    color: var(--text-color);
+    text-align: left;
+    padding: 25px;
+    line-height: 2em;
+}
+
+.reservation-info-text h3{
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+
+
+
+
+
+
+
+
+
+/* Container */
+.form-box {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 12px;
+}
+
+/* Two-column card */
+.card {
+  background: #ededed;
+  border: 1px solid #111;
+  border-radius: 8px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* form | image */
+  gap: 16px;
+}
+
+/* Form */
+form label {
+  display: block;
+  font-size: 0.95rem;
+  color: #333;
+  margin: 10px 0 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background: #fff;
+  font: inherit;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Button (left by default) */
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 4px;
+  background: #b3484a;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+.dining-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #111;
+  border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+/* footer styles */
+footer {
+  background-color: #D9C6A5; /* Toasted Almond (your footer tone) */
+  color: #0B3D2E;           /* Deep green text */
+  padding: 30px 50px;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Flexbox layout for equal columns */
+.footer-container {
+  display: flex;
+  padding-top:  30px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  padding-left: 40px;
+  justify-content: space-between; /* Even spacing between columns */
+  align-items: flex-start;
+  gap: 40px;                      /* Space between columns */
+  flex-wrap: wrap;                /* Makes it responsive */
+}
+
+.footer-column {
+  flex: 1;                        /* Each column gets equal width */
+  min-width: 220px;               /* Prevents squishing on small screens */
+}
+
+.footer-column h3 {
+  margin-bottom: 10px;
+  color: #333333;
+  font-size: 1.3em;
+  border-bottom: 2px solid #0B3D2E;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-column p {
+  margin: 6px 0;
+  font-size: 1em;
+  line-height: 1.8em;
+}

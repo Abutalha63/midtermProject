@@ -1,0 +1,251 @@
+/* Root color scheme */
+:root {
+  --primary-color: #0B3D2E;     /* Deep Green */
+  --accent-color: #E6A400;      /* Saffron/Gold */
+  --bg-color: #FAF3E0;          /* Warm Cream */
+  --text-color: #333333;        /* Charcoal Gray */
+  --highlight-color: #B23A48;   /* Brick Red */
+}
+
+.page {
+  border: 0.5px solid #7c9d7a;   /* soft green outline */
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 1000px;
+  background-color: #FAF3E0;   /* your cream background */
+  border-radius: 8px;
+}
+
+/* header styles */
+.banner-img{
+    width: 100%;
+    height: 200px;
+    margin: 0;
+    padding:0;
+
+
+}
+
+/* Nav bar container */
+.nav-bar{
+  background-color: #9bb39a;  /* your green */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* The UL that holds the items */
+.nav-bar-page-links{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* spread items across bar */
+  height: 50px;                   /* same as bar height */
+  margin: 0;
+  padding: 0 12px;                /* left/right breathing room */
+}
+
+/* Each item grows equally */
+.nav-bar-page-links li{
+  flex: 1;                        /* equal width columns */
+  text-align: center;             /* center the text in each column */
+}
+
+/* Only target the anchors inside the nav */
+.nav-bar-page-links a{
+  display: block;                 /* allows vertical padding to work */
+  padding: 14px 0;
+  font-size: 1.2em;
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Optional: hover/active to match wireframe feel */
+.nav-bar-page-links a:hover{
+  background: rgba(0,0,0,0.08);
+}
+.nav-bar-page-links a.active{
+  background: #E6A400;           /* saffron accent */
+  color: #0B3D2E;
+}
+
+
+
+/* Section background */
+.menu-section {
+  background-color: var(--bg-color); /* your #FAF3E0 */
+  padding: 30px;
+  text-align: center;
+}
+
+/* Title pill */
+.section-title {
+  background-color: var(--highlight-color);
+  color: var(--highlight-color);
+  font-weight: bold;
+  font-style: italic;
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  color: var(--text-color);
+  font-size: larger;
+}
+
+/* Flex container for the cards */
+.menu-row {
+  display: flex;
+  justify-content: center; /* centers them evenly */
+  gap: 20px;               /* space between cards */
+}
+
+/* Individual card */
+.menu-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 250px;             /* fixed width */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Card image */
+.menu-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Info section (bottom part in red) */
+.menu-info {
+  background-color: var(--highlight-color);
+  color: white;
+  padding: 10px 15px;
+  text-align: left;
+  border-radius: 0 0 10px 10px;
+  position: relative;
+}
+
+.menu-info h3 {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.menu-info .price {
+  float: right;
+  font-weight: bold;
+}
+
+
+/* SECTION 3 STYLES */
+/* Whole section */
+.menu-feature {
+  background-color: #FAF3E0; /* light cream */
+  padding: 20px;
+}
+
+/* Flexbox to put left and right next to each other */
+.feature-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Left side */
+.left-side-feature {
+  width: 30%;
+}
+
+/* Title (the pill shape at the top) */
+.feature-title {
+  background-color: #B23A48;  /* dark red */
+  color: white;
+  padding: 8px 15px;
+  text-align: center;
+  border-radius: 15px;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+/* Each red box with text and price */
+.feature-box {
+  background-color: #B23A48;
+  color: white;
+  border-radius: 15px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between; /* one word on left, $$$ on right */
+  font-weight: bold;
+}
+
+/* Right side with big image */
+.right-side-feature {
+  width: 65%;
+  border: 2px solid black;
+  border-radius: 10px;
+  overflow: hidden; /* makes corners smooth */
+}
+
+/* The image */
+.right-side-feature img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fills the box */
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Footer sytles */
+/* Footer styles */
+footer {
+  background-color: #D9C6A5; /* Toasted Almond (your footer tone) */
+  color: #0B3D2E;           /* Deep green text */
+  padding: 30px 50px;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Flexbox layout for equal columns */
+.footer-container {
+  display: flex;
+  padding-top:  30px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  padding-left: 40px;
+  justify-content: space-between; /* Even spacing between columns */
+  align-items: flex-start;
+  gap: 40px;                      /* Space between columns */
+  flex-wrap: wrap;                /* Makes it responsive */
+}
+
+.footer-column {
+  flex: 1;                        /* Each column gets equal width */
+  min-width: 220px;               /* Prevents squishing on small screens */
+}
+
+.footer-column h3 {
+  margin-bottom: 10px;
+  color: #333333;
+  font-size: 1.3em;
+  border-bottom: 2px solid #0B3D2E;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-column p {
+  margin: 6px 0;
+  font-size: 1em;
+  line-height: 1.8em;
+}
